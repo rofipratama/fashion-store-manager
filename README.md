@@ -14,7 +14,7 @@
 | 3 | Sashy Kirana | 261402053 |
 | 4 | Muhammad Farel | 261402044 |
 | 5 | Gita Marsya Silaban | 261402145 |
-| 6 | Bebi Nazwa Ramadhania | 261402 |
+| 6 | Bebi Nazwa Ramadhania | 261402020 |
 
 ## 2. Deskripsi dan Skenario Program
 
