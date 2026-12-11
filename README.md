@@ -9,12 +9,12 @@
 
 | No. | Nama | NIM |
 |---|---|---|
-| 1 | Nama Anggota 1 | NIM |
-| 2 | Nama Anggota 2 | NIM |
-| 3 | Nama Anggota 3 | NIM |
-| 4 | Nama Anggota 4 | NIM |
-| 5 | Nama Anggota 5 | NIM |
-| 6 | Nama Anggota 6 | NIM |
+| 1 | Rofi Adinata Pratama | 261402129 |
+| 2 | Anugrah Aurellio Sitohang | 261402139 |
+| 3 | Sashy Kirana | 261402053 |
+| 4 | Muhammad Farel | 261402044 |
+| 5 | Gita Marsya Silaban | 261402145 |
+| 6 | Bebi Nazwa Ramadhania | 261402 |
 
 ## 2. Deskripsi dan Skenario Program
 
