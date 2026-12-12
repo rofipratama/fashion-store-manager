@@ -216,7 +216,7 @@ gcc main.c produk.c stok.c transaksi.c file.c laporan.c -o fashion_store
 5. Setelah proses kompilasi berhasil, jalankan program.
 
 ```bash
-fashion_store.exe
+.\fashion_store.exe
 ```
 
 ## PENUTUP
