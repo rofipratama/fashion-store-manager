@@ -16,6 +16,10 @@ void tambahStok(struct Produk produk[], int jumlahProduk) {
         printf("Produk tidak ditemukan.\n");
         return;
     }
+
+    printf("\nProduk ditemukan!\n");
+    printf("Nama Produk : %s\n", produk[indeks].nama);
+    printf("Ukuran      : %s\n", produk[indeks].ukuran);
     printf("Stok saat ini: %d\n", produk[indeks].stok);
     printf("Jumlah stok yang ditambahkan: ");
     if (scanf("%d", &tambahan) != 1 || tambahan <= 0) {
