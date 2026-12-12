@@ -4,14 +4,16 @@
 
 void tampilkanRiwayat(struct Transaksi transaksi[], int jumlahTransaksi) {
     int i, j;
-    if (jumlahTransaksi == 0) { printf("Belum ada riwayat transaksi.\n"); return; }
+    if (jumlahTransaksi == 0) { 
+        printf("Belum ada riwayat transaksi.\n"); 
+        return; 
+    }
     for (i = 0; i < jumlahTransaksi; i++) {
-        printf("\nID: %s | Total: Rp%d | Bayar: Rp%d | Kembali: Rp%d\n",
-               transaksi[i].idTransaksi, transaksi[i].total,
+        printf("\nID: %s | Total: Rp%d | Bayar: Rp%d | Kembali: Rp%d\n", transaksi[i].idTransaksi, transaksi[i].total,
                transaksi[i].pembayaran, transaksi[i].kembalian);
         for (j = 0; j < transaksi[i].jumlahItem; j++) {
             printf("  - %s (%s) x%d = Rp%d\n", transaksi[i].detail[j].namaProduk,
-                   transaksi[i].detail[j].ukuran, transaksi[i].detail[j].jumlah,
+                transaksi[i].detail[j].ukuran, transaksi[i].detail[j].jumlah,
                    transaksi[i].detail[j].subtotal);
         }
     }
@@ -29,7 +31,10 @@ void tampilkanProdukTerlaris(struct Transaksi transaksi[], int jumlahTransaksi) 
     int totalTerjual[MAX_TRANSAKSI * MAX_DETAIL] = {0};
     int jumlahKode = 0, i, j, k, posisi, terbesar = 0;
 
-    if (jumlahTransaksi == 0) { printf("Belum ada data penjualan.\n"); return; }
+    if (jumlahTransaksi == 0) { 
+        printf("Belum ada data penjualan.\n"); 
+        return; 
+    }
 
     /* Nested loop: memeriksa setiap detail barang pada setiap transaksi. */
     for (i = 0; i < jumlahTransaksi; i++) {
@@ -47,7 +52,10 @@ void tampilkanProdukTerlaris(struct Transaksi transaksi[], int jumlahTransaksi) 
         }
     }
 
-    if (jumlahKode == 0) { printf("Belum ada barang terjual.\n"); return; }
+    if (jumlahKode == 0) { 
+        printf("Belum ada barang terjual.\n"); 
+        return; 
+    }
     for (i = 0; i < jumlahKode; i++) if (totalTerjual[i] > terbesar) terbesar = totalTerjual[i];
     printf("Produk terlaris (jumlah terjual terbanyak):\n");
     for (i = 0; i < jumlahKode; i++) {
