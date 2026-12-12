@@ -36,7 +36,7 @@ void tampilkanProdukTerlaris(struct Transaksi transaksi[], int jumlahTransaksi) 
         return; 
     }
 
-    /* Nested loop: memeriksa setiap detail barang pada setiap transaksi. */
+ 
     for (i = 0; i < jumlahTransaksi; i++) {
         for (j = 0; j < transaksi[i].jumlahItem; j++) {
             posisi = -1;
